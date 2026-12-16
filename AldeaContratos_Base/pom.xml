@@ -13,15 +13,11 @@
     <!-- Integrantes de la pareja (MISIÓN 0): nombre y correo institucional. -->
        <developers>
         <developer>
-            <name>Carla Calbun 1</name>
+            <name>Carla Calbun</name>
             <email>car.calbun@duocuc.cl</email>
         </developer>
-        <developer>
-            <name>Carlos Calbun 2</name>
-            <email>carlos.calbun@duocuc.cl _2</email>
-        </developer>
     </developers>
-
+         
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
