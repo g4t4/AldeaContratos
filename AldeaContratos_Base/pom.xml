@@ -11,12 +11,14 @@
     <description>EFT DSY1102 · JavaFX + FXML + MVC + DAO/Repository + MySQL</description>
 
     <!-- Integrantes de la pareja (MISIÓN 0): nombre y correo institucional. -->
-    <developers>
+       <developers>
         <developer>
-            <name>MISIÓN 0 · Nombre Apellido del integrante 1</name>
+            <name>Carla Calbun 1</name>
+            <email>car.calbun@duocuc.cl</email>
         </developer>
         <developer>
-            <name>MISIÓN 0 · Nombre Apellido del integrante 2</name>
+            <name>Carlos Calbun 2</name>
+            <email>carlos.calbun@duocuc.cl _2</email>
         </developer>
     </developers>
 
